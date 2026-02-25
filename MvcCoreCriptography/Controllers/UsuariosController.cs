@@ -12,7 +12,7 @@ namespace MvcCoreCriptography.Controllers
             this.repo = repo;
         }
 
-        public IActionResult Registrar()
+        public IActionResult Register()
         {
             return View();
         }

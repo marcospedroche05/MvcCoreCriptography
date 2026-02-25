@@ -25,7 +25,7 @@
             } else
             {
                 //COMPARAMOS BYTE A BYTE    
-                for(int i = 0; i <= a.Length; i++)
+                for(int i = 0; i < a.Length; i++)
                 {
                     if (a[i].Equals(b[i]) == false)
                     {
